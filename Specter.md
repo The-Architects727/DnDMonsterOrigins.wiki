@@ -1,0 +1,1 @@
+![](https://github.com/The-Architects727/DnDMonsterOrigins/blob/master/TraitsPictures/Specter/allTraits.png)
